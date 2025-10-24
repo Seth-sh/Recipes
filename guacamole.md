@@ -4,6 +4,5 @@
 
 - Avacado 
 - Lime
-- Salt 
 
 ## Instructions 
