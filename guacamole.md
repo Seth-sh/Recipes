@@ -4,5 +4,9 @@
 
 - Avacado 
 - Lime
+- Salt 
 
 ## Instructions 
+
+- Half the avocado 
+
